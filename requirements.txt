@@ -1,4 +1,0 @@
-google-genai
-huggingface_hub
-ollama
-python-dotenv
